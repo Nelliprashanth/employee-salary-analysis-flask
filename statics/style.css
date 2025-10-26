@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Python EDA & Visualization</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Welcome to EDA & Data Visualization Website</h1>
+    
+    <h2>Dataset Statistics</h2>
+    {% for table in tables %}
+        {{ table|safe }}
+    {% endfor %}
+
+    <h2>Visualization</h2>
+    <img src="{{ plot }}" alt="Salary Plot">
+</body>
+</html>
